@@ -1,5 +1,5 @@
 public class AuthorMessage extends MessageDecorator{
-    private String author;
+    private final String author;
 
     public AuthorMessage(Message message,  String author) {
         super(message);
